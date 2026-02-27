@@ -1,0 +1,24 @@
+
+# OS Files
+.DS_Store
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Large Model Files
+*.h5
+*.pkl
+
+# Large Dataset Folders
+Apple___Apple_scab/
+Tomato___Early_blight/
+test/
+
+# Streamlit cache
+.streamlit/
